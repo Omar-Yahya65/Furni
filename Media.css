@@ -1,0 +1,60 @@
+@media (max-width: 992px) {
+    .product_section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product_title {
+        width: 80%;
+        margin-bottom: 40px;
+    }
+
+    .cards {
+        width: 60%;
+        flex-direction: column;
+    }
+
+    .card-d {
+        width: 80%;
+    }
+
+    .main {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .title {
+        text-align: center;
+    }
+
+    .title p {
+        text-align: center;
+        transform: translateX(20%);
+    }
+
+    .title_about {
+        width: 100%;
+    }
+
+    .om {
+        flex-direction: column;
+    }
+
+    .card_about {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .firstcard,
+    .seccard {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .big-img {
+        width: 100%;
+        height: 600px;
+    }
+}
